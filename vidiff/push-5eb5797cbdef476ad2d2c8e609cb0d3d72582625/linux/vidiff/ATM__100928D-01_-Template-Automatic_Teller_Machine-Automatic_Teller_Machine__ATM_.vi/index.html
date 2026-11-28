@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VI comparison report</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;background:light-dark(#fff,#0d1117);color:light-dark(#1f2328,#e6edf3)}
+body{margin:0 auto;padding:24px;max-width:1600px}a{color:light-dark(#0969da,#58a6ff)}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:28px}h3{font-size:1rem}
+article{border:1px solid light-dark(#d0d7de,#30363d);border-radius:8px;margin:12px 0;padding:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+nav ul{display:flex;flex-wrap:wrap;gap:12px 24px;padding-left:20px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.5}
+table{width:100%;table-layout:fixed;border-collapse:collapse}th{text-align:left;padding:8px}
+td{vertical-align:top;padding:8px;overflow:auto}img{max-width:100%;height:auto;background:white}
+.note{font-size:.9rem;opacity:.8}
+</style></head><body><h1>VI comparison report</h1>
+<p class="note">Generated 11/23/2026 from LabVIEW XML comparison data. <a href="comparison.xml">Download source XML</a>. Click a screenshot to view its full resolution.</p><section><h2>Compared VIs</h2><dl><dt>Before</dt><dd>/workspace-base/ATM (100928D-01)/Template/Automatic Teller Machine/Automatic Teller Machine (ATM).vi</dd><dt>After</dt><dd>/workspace/ATM (100928D-01)/Template/Automatic Teller Machine/Automatic Teller Machine (ATM).vi</dd></dl>
+<nav aria-label="Change summary"><ul>
+<li><a href="#comparison-1-fpfunc">Front panel functional changes: 0</a></li>
+<li><a href="#comparison-1-fpcosm">Front panel position/size changes: 0</a></li>
+<li><a href="#comparison-1-bdfunc">Block diagram functional changes: 42</a></li>
+<li><a href="#comparison-1-bdcosm">Block diagram cosmetic changes: 0</a></li>
+<li><a href="#comparison-1-atr">VI attribute changes: 0</a></li>
+</ul></nav>
+<section id="comparison-1-fpfunc"><h2>Front panel functional changes (0)</h2>
+<p>No changes reported in this category.</p>
+</section>
+<section id="comparison-1-fpcosm"><h2>Front panel position/size changes (0)</h2>
+<p>No changes reported in this category.</p>
+</section>
+<section id="comparison-1-bdfunc"><h2>Block diagram functional changes (42)</h2>
+<article><h3>1. Type Definition — Initial State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Initial State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balance &quot; to &quot;&#x27;Initial State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balance &quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/0_0_6033_6033_1.png"><img loading="lazy" src="comparison_files/0_0_6033_6033_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/0_0_6033_6033_2.png"><img loading="lazy" src="comparison_files/0_0_6033_6033_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>2. Type Definition — Exit State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Exit State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balance Inq&quot; to &quot;&#x27;Exit State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balance Inq&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/1_0_6676_6676_1.png"><img loading="lazy" src="comparison_files/1_0_6676_6676_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/1_0_6676_6676_2.png"><img loading="lazy" src="comparison_files/1_0_6676_6676_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>3. Type Definition — Error Exit State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Error Exit State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balan&quot; to &quot;&#x27;Error Exit State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balan&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/2_0_6655_6655_1.png"><img loading="lazy" src="comparison_files/2_0_6655_6655_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/2_0_6655_6655_2.png"><img loading="lazy" src="comparison_files/2_0_6655_6655_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>4. Case Structure — data type</h3>
+<pre>changed</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/3_0_887_887_1.png"><img loading="lazy" src="comparison_files/3_0_887_887_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/3_0_887_887_2.png"><img loading="lazy" src="comparison_files/3_0_887_887_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>5. Type Definition — Init Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Init Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot; to &quot;&#x27;Init Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/4_0_1207_1207_1.png"><img loading="lazy" src="comparison_files/4_0_1207_1207_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/4_0_1207_1207_2.png"><img loading="lazy" src="comparison_files/4_0_1207_1207_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>6. Type Definition — Card Ignored Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Card Ignored Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot; to &quot;&#x27;Card Ignored Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/5_0_1633_1633_1.png"><img loading="lazy" src="comparison_files/5_0_1633_1633_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/5_0_1633_1633_2.png"><img loading="lazy" src="comparison_files/5_0_1633_1633_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>7. Type Definition — Card Event Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Card Event Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, &quot; to &quot;&#x27;Card Event Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, &quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/5_1_1612_1612_1.png"><img loading="lazy" src="comparison_files/5_1_1612_1612_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/5_1_1612_1612_2.png"><img loading="lazy" src="comparison_files/5_1_1612_1612_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>8. Type Definition — Enter Ignored Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Enter Ignored Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot; to &quot;&#x27;Enter Ignored Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/6_0_1776_1776_1.png"><img loading="lazy" src="comparison_files/6_0_1776_1776_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/6_0_1776_1776_2.png"><img loading="lazy" src="comparison_files/6_0_1776_1776_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>9. Type Definition — Enter Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Enter Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balan&quot; to &quot;&#x27;Enter Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balan&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/7_0_1811_1811_1.png"><img loading="lazy" src="comparison_files/7_0_1811_1811_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/7_0_1811_1811_2.png"><img loading="lazy" src="comparison_files/7_0_1811_1811_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>10. Type Definition — Left Release Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Left Release Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot; to &quot;&#x27;Left Release Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/8_0_1940_1940_1.png"><img loading="lazy" src="comparison_files/8_0_1940_1940_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/8_0_1940_1940_2.png"><img loading="lazy" src="comparison_files/8_0_1940_1940_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>11. Type Definition — Right Release Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Right Release Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot; to &quot;&#x27;Right Release Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/9_0_2263_2263_1.png"><img loading="lazy" src="comparison_files/9_0_2263_2263_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/9_0_2263_2263_2.png"><img loading="lazy" src="comparison_files/9_0_2263_2263_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>12. Type Definition — Typing Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Typing Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bala&quot; to &quot;&#x27;Typing Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bala&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/10_0_2541_2541_1.png"><img loading="lazy" src="comparison_files/10_0_2541_2541_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/10_0_2541_2541_2.png"><img loading="lazy" src="comparison_files/10_0_2541_2541_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>13. Type Definition — Timeout Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Timeout Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot; to &quot;&#x27;Timeout Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/11_0_2594_2594_1.png"><img loading="lazy" src="comparison_files/11_0_2594_2594_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/11_0_2594_2594_2.png"><img loading="lazy" src="comparison_files/11_0_2594_2594_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>14. Type Definition — Timeout Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Timeout Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot; to &quot;&#x27;Timeout Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/12_0_5844_5844_1.png"><img loading="lazy" src="comparison_files/12_0_5844_5844_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/12_0_5844_5844_2.png"><img loading="lazy" src="comparison_files/12_0_5844_5844_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>15. Type Definition — Card Inserted Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Card Inserted Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot; to &quot;&#x27;Card Inserted Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cas&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/13_0_2763_2763_1.png"><img loading="lazy" src="comparison_files/13_0_2763_2763_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/13_0_2763_2763_2.png"><img loading="lazy" src="comparison_files/13_0_2763_2763_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>16. Type Definition — Account Entered Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Account Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot; to &quot;&#x27;Account Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/14_0_2943_2943_1.png"><img loading="lazy" src="comparison_files/14_0_2943_2943_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/14_0_2943_2943_2.png"><img loading="lazy" src="comparison_files/14_0_2943_2943_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>17. Type Definition — Deposit Entered Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Deposit Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot; to &quot;&#x27;Deposit Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/15_0_2973_2973_1.png"><img loading="lazy" src="comparison_files/15_0_2973_2973_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/15_0_2973_2973_2.png"><img loading="lazy" src="comparison_files/15_0_2973_2973_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>18. Type Definition — Withdraw Entered Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Withdraw Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast &quot; to &quot;&#x27;Withdraw Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast &quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/16_0_3003_3003_1.png"><img loading="lazy" src="comparison_files/16_0_3003_3003_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/16_0_3003_3003_2.png"><img loading="lazy" src="comparison_files/16_0_3003_3003_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>19. Type Definition — Idle Entered Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Idle Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot; to &quot;&#x27;Idle Entered Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/17_0_3033_3033_1.png"><img loading="lazy" src="comparison_files/17_0_3033_3033_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/17_0_3033_3033_2.png"><img loading="lazy" src="comparison_files/17_0_3033_3033_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>20. Type Definition — Not Verified Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Not Verified Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot; to &quot;&#x27;Not Verified Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/18_0_3171_3171_1.png"><img loading="lazy" src="comparison_files/18_0_3171_3171_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/18_0_3171_3171_2.png"><img loading="lazy" src="comparison_files/18_0_3171_3171_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>21. Type Definition — Verified Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Verified Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Ba&quot; to &quot;&#x27;Verified Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Ba&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/19_0_3302_3302_1.png"><img loading="lazy" src="comparison_files/19_0_3302_3302_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/19_0_3302_3302_2.png"><img loading="lazy" src="comparison_files/19_0_3302_3302_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>22. Type Definition — Menu Shown Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Menu Shown Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, &quot; to &quot;&#x27;Menu Shown Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, &quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/20_0_3515_3515_1.png"><img loading="lazy" src="comparison_files/20_0_3515_3515_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/20_0_3515_3515_2.png"><img loading="lazy" src="comparison_files/20_0_3515_3515_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>23. Type Definition — Deposit Prompt Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Deposit Prompt Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Ca&quot; to &quot;&#x27;Deposit Prompt Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Ca&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/21_0_3773_3773_1.png"><img loading="lazy" src="comparison_files/21_0_3773_3773_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/21_0_3773_3773_2.png"><img loading="lazy" src="comparison_files/21_0_3773_3773_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>24. Type Definition — Withdraw Prompt Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Withdraw Prompt Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot; to &quot;&#x27;Withdraw Prompt Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast C&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/22_0_3974_3974_1.png"><img loading="lazy" src="comparison_files/22_0_3974_3974_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/22_0_3974_3974_2.png"><img loading="lazy" src="comparison_files/22_0_3974_3974_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>25. Type Definition — Deposit Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Deposit Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot; to &quot;&#x27;Deposit Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/23_0_4133_4133_1.png"><img loading="lazy" src="comparison_files/23_0_4133_4133_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/23_0_4133_4133_2.png"><img loading="lazy" src="comparison_files/23_0_4133_4133_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>26. Type Definition — Withdraw Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Withdraw Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Ba&quot; to &quot;&#x27;Withdraw Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Ba&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/24_0_4643_4643_1.png"><img loading="lazy" src="comparison_files/24_0_4643_4643_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/24_0_4643_4643_2.png"><img loading="lazy" src="comparison_files/24_0_4643_4643_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>27. Type Definition — Fast Cash Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Fast Cash Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, B&quot; to &quot;&#x27;Fast Cash Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, B&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/25_0_5251_5251_1.png"><img loading="lazy" src="comparison_files/25_0_5251_5251_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/25_0_5251_5251_2.png"><img loading="lazy" src="comparison_files/25_0_5251_5251_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>28. Case Structure — case added</h3>
+<pre>[ &quot;Fast Cash $100&quot; ]</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_0_0_887_1.png"><img loading="lazy" src="comparison_files/26_0_0_887_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_0_0_887_2.png"><img loading="lazy" src="comparison_files/26_0_0_887_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>29. Unbundle By Name — added</h3>
+<pre>added at (433,618)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_1_0_1641_1.png"><img loading="lazy" src="comparison_files/26_1_0_1641_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_1_0_1641_2.png"><img loading="lazy" src="comparison_files/26_1_0_1641_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>30. Unbundle By Name — added</h3>
+<pre>added at (554,597)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_2_0_1783_1.png"><img loading="lazy" src="comparison_files/26_2_0_1783_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_2_0_1783_2.png"><img loading="lazy" src="comparison_files/26_2_0_1783_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>31. Numeric Constant — Fast $100 Amount — added</h3>
+<pre>added at (658,633)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_3_0_4726_1.png"><img loading="lazy" src="comparison_files/26_3_0_4726_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_3_0_4726_2.png"><img loading="lazy" src="comparison_files/26_3_0_4726_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>32. SubVI — Withdraw Funds.vi — added</h3>
+<pre>added at (707,641)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_4_0_1819_1.png"><img loading="lazy" src="comparison_files/26_4_0_1819_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_4_0_1819_2.png"><img loading="lazy" src="comparison_files/26_4_0_1819_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>33. Type Definition — Fast $100 Complete Message — added</h3>
+<pre>added at (844,581)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_5_0_4142_1.png"><img loading="lazy" src="comparison_files/26_5_0_4142_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_5_0_4142_2.png"><img loading="lazy" src="comparison_files/26_5_0_4142_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>34. Type Definition — Fast $100 Failed Message — added</h3>
+<pre>added at (863,606)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_6_0_3785_1.png"><img loading="lazy" src="comparison_files/26_6_0_3785_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_6_0_3785_2.png"><img loading="lazy" src="comparison_files/26_6_0_3785_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>35. Select — added</h3>
+<pre>added at (987,621)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_7_0_2551_1.png"><img loading="lazy" src="comparison_files/26_7_0_2551_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_7_0_2551_2.png"><img loading="lazy" src="comparison_files/26_7_0_2551_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>36. Bundle By Name — added</h3>
+<pre>added at (1005,569)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_8_0_2738_1.png"><img loading="lazy" src="comparison_files/26_8_0_2738_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_8_0_2738_2.png"><img loading="lazy" src="comparison_files/26_8_0_2738_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>37. SubVI — Build ATM Message.vi — added</h3>
+<pre>added at (1044,641)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/26_9_0_2949_1.png"><img loading="lazy" src="comparison_files/26_9_0_2949_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/26_9_0_2949_2.png"><img loading="lazy" src="comparison_files/26_9_0_2949_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>38. Type Definition — Fast $100 Next State — added</h3>
+<pre>added at (1156,605)</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/27_0_0_3309_1.png"><img loading="lazy" src="comparison_files/27_0_0_3309_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/27_0_0_3309_2.png"><img loading="lazy" src="comparison_files/27_0_0_3309_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>39. Type Definition — Balance Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Balance Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot; to &quot;&#x27;Balance Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Bal&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/28_0_5472_5472_1.png"><img loading="lazy" src="comparison_files/28_0_5472_5472_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/28_0_5472_5472_2.png"><img loading="lazy" src="comparison_files/28_0_5472_5472_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>40. Type Definition — None Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;None Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot; to &quot;&#x27;None Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/29_0_5646_5646_1.png"><img loading="lazy" src="comparison_files/29_0_5646_5646_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/29_0_5646_5646_2.png"><img loading="lazy" src="comparison_files/29_0_5646_5646_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>41. Type Definition — Terminate Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Terminate Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, B&quot; to &quot;&#x27;Terminate Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, B&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/30_0_5739_5739_1.png"><img loading="lazy" src="comparison_files/30_0_5739_5739_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/30_0_5739_5739_2.png"><img loading="lazy" src="comparison_files/30_0_5739_5739_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+<article><h3>42. Type Definition — Exit Next State — numeric representation</h3>
+<pre>changed from &quot;&#x27;Exit Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot; to &quot;&#x27;Exit Next State&#x27;: typedef &#x27;ATM States.ctl&#x27;
+unsigned word [16-bit integer (0 to 65535)] enum {Initialize, Wait for Event, Card Inserted, Process Input, Verify Account, Show Main Menu, Deposit Prompt, Withdraw Prompt, Deposit, Withdraw, Fast Cash, Balanc&quot;</pre>
+<table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody><tr>
+<td><a href="comparison_files/31_0_5917_5917_1.png"><img loading="lazy" src="comparison_files/31_0_5917_5917_1.png" alt="Before"></a></td>
+<td><a href="comparison_files/31_0_5917_5917_2.png"><img loading="lazy" src="comparison_files/31_0_5917_5917_2.png" alt="After"></a></td>
+</tr></tbody></table>
+</article>
+</section>
+<section id="comparison-1-bdcosm"><h2>Block diagram cosmetic changes (0)</h2>
+<p>No changes reported in this category.</p>
+</section>
+<section id="comparison-1-atr"><h2>VI attribute changes (0)</h2>
+<p>No changes reported in this category.</p>
+</section>
+</section>
+</body></html>
