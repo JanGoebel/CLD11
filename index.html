@@ -281,7 +281,7 @@
   <script>
   (function(){
     var RT = {"vidiff": {"label": "VIDiff", "platforms": {"linux": {"wf": "vidiff-linux-container.yml", "inputs": {"head_sha": "{sha}", "base_sha": "{parent}"}}}}, "snapshots2": {"label": "VI Snapshots", "platforms": {"linux": {"wf": "vi-snapshots-json.yml", "inputs": {"mode": "head", "target_sha": "{sha}"}}}}};
-    var RT_TIMING = {"vidiff": {"linux": {"total": 112.5, "work": null}}, "snapshots2": {"linux": {"total": null, "work": null}}};
+    var RT_TIMING = {"vidiff": {"linux": {"total": 112.5, "work": null}}, "snapshots2": {"linux": {"total": 227.0, "work": null}}};
     var REPO = "JanGoebel/CLD11";
     var BRANCH = "main";
     var TOK_KEY = "lvci_dispatch_token";
@@ -1293,8 +1293,8 @@
     // activities to queue. Reuses dispatchCells (oldest-first, snapshots as one
     // backfill) + the same token and optimistic-queued bridge as every other
     // dispatch on the dashboard.
-    var HIST = [{"sha": "c5b2efed7fa126213a7f6e2dbf06a7b79764c6db", "short": "c5b2efe", "msg": "Add CLD sample exam ATM (100928D-01) with LabVIEW project", "dep_only": false, "snapshots2": {"windows": {"have": 0, "total": 1}, "linux": {"have": 0, "total": 1}}}];                        // [{sha, short, msg}] newest-first (project revisions)
-    var RAN = {};                     // {cap:1} caps with a result/active run somewhere in history
+    var HIST = [{"sha": "c5b2efed7fa126213a7f6e2dbf06a7b79764c6db", "short": "c5b2efe", "msg": "Add CLD sample exam ATM (100928D-01) with LabVIEW project", "dep_only": false, "snapshots2": {"windows": {"have": 0, "total": 1}, "linux": {"have": 1, "total": 1}}}];                        // [{sha, short, msg}] newest-first (project revisions)
+    var RAN = {"snapshots": 1, "snapshots2": 1};                     // {cap:1} caps with a result/active run somewhere in history
     var CAP_META = {                            // label + sub for each known capability
       'snapshots2':  ['VI Snapshots', 'Renders interactive front panels and block diagrams'],
       'vidiff':      ['VIDiff',       'Visual diff of the VIs each revision changed'],
@@ -1946,7 +1946,7 @@
   <script>
   (function(){
     var RT = {"vidiff": {"label": "VIDiff", "platforms": {"linux": {"wf": "vidiff-linux-container.yml", "inputs": {"head_sha": "{sha}", "base_sha": "{parent}"}}}}, "snapshots2": {"label": "VI Snapshots", "platforms": {"linux": {"wf": "vi-snapshots-json.yml", "inputs": {"mode": "head", "target_sha": "{sha}"}}}}};
-    var HIST = [{"sha": "c5b2efed7fa126213a7f6e2dbf06a7b79764c6db", "short": "c5b2efe", "msg": "Add CLD sample exam ATM (100928D-01) with LabVIEW project", "dep_only": false, "snapshots2": {"windows": {"have": 0, "total": 1}, "linux": {"have": 0, "total": 1}}}];
+    var HIST = [{"sha": "c5b2efed7fa126213a7f6e2dbf06a7b79764c6db", "short": "c5b2efe", "msg": "Add CLD sample exam ATM (100928D-01) with LabVIEW project", "dep_only": false, "snapshots2": {"windows": {"have": 0, "total": 1}, "linux": {"have": 1, "total": 1}}}];
     var REPO = "JanGoebel/CLD11";
     var BRANCH = "main";
     var TOK_KEY = "lvci_dispatch_token";
@@ -2126,12 +2126,12 @@
   </script>
   <main class="lvci-main">
   <h1>CI Dashboard — CLD11</h1>
-  <div class="sub">Last updated: 2026-11-28 16:45 UTC &nbsp;|&nbsp; Auto-refreshes every 15 min</div>
+  <div class="sub">Last updated: 2026-11-28 22:43 UTC &nbsp;|&nbsp; Auto-refreshes every 15 min</div>
   <div class="nav">
     <a href="https://github.com/JanGoebel/CLD11">GitHub</a>
     <a href="https://github.com/JanGoebel/CLD11/actions">Actions</a>
   </div>
-  <div id="lvci-backfill" class="lvci-backfill" role="region" aria-label="Run CI for existing history" style="display:none"><div class="lvci-bf-main"><div class="lvci-bf-icon" aria-hidden="true">&#9889;</div><div class="lvci-bf-text"><strong>Populate the dashboard with your history</strong><span>This dashboard has no results yet. Populate it with CI for all <b id="lvci-bf-count"></b> revisions &mdash; processed <b>oldest&nbsp;&rarr;&nbsp;newest</b> so snapshots and diffs build on one another with no duplicated work. The button opens a <a href="#" id="lvci-bf-custom" style="color:var(--link)">chooser</a> where you pick what to run &mdash; nothing starts until you confirm.</span><span class="lvci-bf-note">Queued runs wait for a free runner and start automatically as earlier ones finish &mdash; nothing is lost &mdash; so it&rsquo;s safe to queue the whole history at once.</span><details class="lvci-bf-info"><summary>&#9432; How concurrency works</summary><div class="lvci-bf-infobody">GitHub caps how many CI jobs run at the same time <b>per account</b> &mdash; shared across every repository you own (for example 20 jobs on Free, 40 on Pro), not per repo &mdash; and queues the rest in the order they were created. A history backfill is paced by that account-wide limit; routine pushes and tooling updates draw from the same pool. If a queued run ever ends without reporting a result (out of Actions minutes, a billing block, or cancelled while waiting), its cell shows a red <b>Failed</b> badge linking to the dead run instead of quietly resetting.</div></details></div><div class="lvci-bf-actions"><button type="button" id="lvci-bf-run" class="cidash-btn cidash-go">&#9654; Populate history&hellip;</button><button type="button" id="lvci-bf-dismiss" class="cidash-btn cidash-ghost">Dismiss</button></div></div><div id="lvci-bf-tok" class="lvci-bf-tok" style="display:none">Paste a token with <strong>Actions: Read and write</strong> on this repository &mdash; the same token you set the dashboard up with works here too, or <a id="lvci-bf-tok-link" target="_blank" rel="noopener" style="color:var(--link)">create one &#8599;</a>.<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:7px"><input id="lvci-bf-tok-input" type="password" autocomplete="off" placeholder="github_pat_&hellip; or ghp_&hellip;" style="flex:1 1 240px;min-width:180px;padding:7px 10px;background:var(--bg);color:var(--fg);border:1px solid var(--border);border-radius:6px;font-family:ui-monospace,Menlo,monospace;font-size:.8em"><button type="button" id="lvci-bf-tok-save" class="cidash-btn cidash-go">Save &amp; run</button></div></div><div id="lvci-bf-status" class="lvci-bf-status" role="status" aria-live="polite"></div></div>
+
   <div class="controls">
     <div class="cidash-search">
       <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M10.68 11.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06ZM12 7a5 5 0 1 0-10 0 5 5 0 0 0 10 0Z"/></svg>
@@ -2397,7 +2397,7 @@
         <div class="cidash-rev-wrap">
           <span class="cidash-avatar" style="background:hsl(183,42%,45%)" title="Jan Goebel" aria-hidden="true">J</span>
           <div class="cidash-rev-body">
-            <div class="cidash-rev-line1"><a href="https://JanGoebel.github.io/CLD11/vi-snapshots/index.html?sha=c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" class="cidash-rev-msg" title="Add CLD sample exam ATM (100928D-01) with LabVIEW project">Add CLD sample exam ATM (100928D-01) with LabVIEW project</a></div>
+            <div class="cidash-rev-line1"><a href="https://JanGoebel.github.io/CLD11/vi-snapshots/index.html?sha=c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" class="cidash-rev-msg" title="Add CLD sample exam ATM (100928D-01) with LabVIEW project">Add CLD sample exam ATM (100928D-01) with LabVIEW project</a><a href="https://JanGoebel.github.io/CLD11/vi-snapshots/index.html?sha=c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" class="snap-glyph" title="Snapshots exist for this revision" aria-label="Snapshots exist for this revision"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true" style="vertical-align:text-bottom;flex:0 0 auto"><path d="M1.75 2.5a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25h.94l8.5-8.5a.25.25 0 0 1 .354 0l1.756 1.757V2.75a.25.25 0 0 0-.25-.25H1.75ZM14.5 9.232 11.06 5.79 3.852 13h9.898a.25.25 0 0 0 .25-.25V9.232ZM1.75 1h12.5c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25V2.75C0 1.784.784 1 1.75 1ZM5.5 6a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"/></svg></a></div>
             <div class="cidash-rev-meta"><a href="https://JanGoebel.github.io/CLD11/vi-snapshots/index.html?sha=c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" class="cidash-rev-sha" title="Browse this revision's VIs in the VI Browser">c5b2efe</a><span class="cidash-rev-dot">&middot;</span>Jan Goebel<span class="cidash-rev-dot">&middot;</span>2026-11-07</div>
           </div>
         </div>
@@ -2405,7 +2405,7 @@
       <td style="text-align:center;color:var(--fg-muted);font-size:.75em">—</td>
       <td style="text-align:center;color:var(--fg-muted);font-size:.75em">—</td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="vidiff" data-sha="c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" data-parent="" data-short="c5b2efe" title="Run VIDiff for commit c5b2efe">&#9655;</a></td>
-      <td style="text-align:center"><a href="#" class="cidash-run" data-cap="snapshots2" data-sha="c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" data-parent="" data-short="c5b2efe" title="Run VI Snapshots for commit c5b2efe">&#9655;</a></td>
+      <td style="text-align:center" class="cidash-cap-cell" data-cap="snapshots2" data-sha="c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" data-parent="" data-short="c5b2efe" data-ts="" data-done="true"><span class="cidash-chip cc-info" title="Snapshots rendered for all 1 VIs in this revision"><a href="https://JanGoebel.github.io/CLD11/vi-snapshots/index.html?sha=c5b2efed7fa126213a7f6e2dbf06a7b79764c6db" style="color:inherit">1</a></span></td>
       <td style="text-align:center;color:var(--fg-muted);font-size:.75em">—</td>
       <td style="text-align:center;color:var(--fg-muted);font-size:.75em">—</td>
       <td style="text-align:center;color:var(--fg-muted);font-size:.75em">—</td>
