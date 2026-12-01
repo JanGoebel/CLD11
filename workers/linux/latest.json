@@ -1,7 +1,7 @@
 {
-  "version": "linux-4ce478ba9bb6",
+  "version": "linux-ba5e4015b64e",
   "platform": "linux",
-  "manifest_url": "https://jangoebel.github.io/CLD11/workers/linux/linux-4ce478ba9bb6/manifest.html",
-  "build_date": "2026-11-22T22:59:27Z",
-  "git_sha": "c9e2baf68e910b1fd2525c08fd21dd7f0bdb2005"
+  "manifest_url": "https://jangoebel.github.io/CLD11/workers/linux/linux-ba5e4015b64e/manifest.html",
+  "build_date": "2026-12-01T22:15:00Z",
+  "git_sha": "52aef5c5e197a1bb738b19c79558ee0d37b9ed3f"
 }
