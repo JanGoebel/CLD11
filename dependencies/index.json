@@ -431,7 +431,7 @@
         },
         {
           "name": "curl",
-          "version": "7.81.0-1ubuntu1.30"
+          "version": "7.81.0-1ubuntu1.33"
         },
         {
           "name": "dash",
@@ -775,7 +775,7 @@
         },
         {
           "name": "libcurl4",
-          "version": "7.81.0-1ubuntu1.30"
+          "version": "7.81.0-1ubuntu1.33"
         },
         {
           "name": "libdata-dump-perl",
